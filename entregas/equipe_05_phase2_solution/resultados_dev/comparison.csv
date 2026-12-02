@@ -1,0 +1,16 @@
+experiment,method,change,ndcg@10,recall@100,mrr@10
+semantico_v1,dense,baseline,0.8230845355072103,0.9,0.8083333333333333
+semantico_v1,rrf,baseline,0.8216237438125819,1.0,0.8066666666666666
+semantico_v1,reranked,baseline,0.9662378980226494,1.0,0.9555555555555556
+semantico_v1,dense,baseline,0.8420619835714305,0.9,0.8333333333333334
+semantico_v1,rrf,baseline,0.8549570771459152,1.0,0.84
+semantico_v1,reranked,baseline,0.9662378980226494,1.0,0.9555555555555556
+semantico_v2,dense,rerank com título+texto,0.7753953169047638,0.8333333333333334,0.7666666666666667
+semantico_v2,rrf,rerank com título+texto,0.7988059063721061,1.0,0.7775
+semantico_v2,reranked,rerank com título+texto,0.9539355564750313,1.0,0.9388888888888889
+semantico_v3,dense,rerank só top-30 do pool,0.8087286502380971,0.8666666666666667,0.8
+semantico_v3,rrf,rerank só top-30 do pool,0.8420619835714305,1.0,0.8333333333333334
+semantico_v3,reranked,rerank só top-30 do pool,0.9753953169047639,1.0,0.9666666666666667
+semantico_v4,dense,rerank top-30 com título+texto,0.8230845355072103,0.9,0.8083333333333333
+semantico_v4,rrf,rerank top-30 com título+texto,0.8420619835714305,1.0,0.8333333333333334
+semantico_v4,reranked,rerank top-30 com título+texto,0.9753953169047639,1.0,0.9666666666666667
