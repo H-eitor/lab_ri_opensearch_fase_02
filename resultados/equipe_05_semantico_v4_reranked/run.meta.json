@@ -2,10 +2,11 @@
   "backend": "opensearch",
   "config": {
     "analyzer": "portuguese",
-    "bm25_b": 0.75,
+    "bm25_b": 0.9,
     "bm25_k1": 1.2,
     "candidate_k": 100,
     "mode": "reranked",
+    "opensearch_version": "3.9.0",
     "rrf_k": 60,
     "team_id": "equipe_05",
     "title_boost": 1.0
@@ -23,7 +24,7 @@
     "reranker_revision": "1427fd652930e4ba29e8149678df786c240d8825"
   },
   "queries_sha256": "e70c7b7abe3cc489b9d47092f31fbf00c416a2eaec7ecc192d31217ca32bd5f3",
-  "run_sha256": "735e211e57c10cd10103c8c7fc59b72f2dc426bf567e075cc40f6925e0fb5253",
+  "run_sha256": "0355ee00157f102e292fa039ce06731336843a44721e3f4e326b9a60276614cd",
   "server": {
     "build_date": "2026-09-23T01:01:31.883915140Z",
     "build_hash": "4ee42a94e87f66fbf1e62a9871b1b87f91e02472",
