@@ -1,4 +1,0 @@
-experiment,method,change,ndcg@10,recall@100,mrr@10
-semantico_v1,dense,baseline,0.8230845355072103,0.9,0.8083333333333333
-semantico_v1,rrf,baseline,0.8216237438125819,1.0,0.8066666666666666
-semantico_v1,reranked,baseline,0.9662378980226494,1.0,0.9555555555555556
